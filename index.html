@@ -49,7 +49,7 @@
 
   /* Games */
   .game{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .game .media{background:#000;aspect-ratio:460/215;display:flex}
+  .game .media{background:#000;aspect-ratio:460/215;display:flex;margin:28px 0 28px 28px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
   .game .media a{display:block;width:100%}
   .game .media img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .4s}
   .game .media a:hover img{transform:scale(1.03)}
@@ -83,6 +83,7 @@
     .links a{display:none}
     .game,.about{grid-template-columns:1fr}
     .game .info{padding:0 26px 30px}
+    .game .media{margin:20px 20px 0}
     .btn.ghost{margin:12px 0 0}
   }
 </style>
